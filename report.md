@@ -1,0 +1,1 @@
+I learn't about Git and GitHub. Git is a version control system. It tracks and manages the state of the code, with all the changes that were made. Then GitHub is a platform that allows us to host and share the code.
